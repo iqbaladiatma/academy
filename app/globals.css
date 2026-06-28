@@ -1,0 +1,361 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mario);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+/* Mario Bros Theme Colors */
+:root {
+  /* Sky blue background like Mario levels */
+  --background: oklch(0.92 0.02 240);
+  --foreground: oklch(0.2 0.02 30);
+  
+  /* Cards with slight transparency */
+  --card: oklch(1 0 0 / 0.9);
+  --card-foreground: oklch(0.2 0.02 30);
+  
+  /* Popover */
+  --popover: oklch(1 0 0 / 0.95);
+  --popover-foreground: oklch(0.2 0.02 30);
+  
+  /* Mario Red for primary */
+  --primary: oklch(0.65 0.22 15);
+  --primary-foreground: oklch(1 0 0);
+  
+  /* Grass Green for secondary */
+  --secondary: oklch(0.55 0.18 140);
+  --secondary-foreground: oklch(1 0 0);
+  
+  /* Ground Brown for muted */
+  --muted: oklch(0.75 0.08 45);
+  --muted-foreground: oklch(0.35 0.04 30);
+  
+  /* Brick Red for accent */
+  --accent: oklch(0.6 0.18 25);
+  --accent-foreground: oklch(1 0 0);
+  
+  /* Coin Gold for destructive/highlight */
+  --destructive: oklch(0.55 0.2 25);
+  
+  /* Ground/Wood colors */
+  --border: oklch(0.7 0.08 40);
+  --input: oklch(0.85 0.06 40);
+  --ring: oklch(0.65 0.22 15);
+  
+  /* Chart colors */
+  --chart-1: oklch(0.65 0.22 15);
+  --chart-2: oklch(0.55 0.18 140);
+  --chart-3: oklch(0.85 0.15 50);
+  --chart-4: oklch(0.9 0.1 200);
+  --chart-5: oklch(0.6 0.16 200);
+  
+  --radius: 0.75rem;
+  
+  /* Sidebar colors */
+  --sidebar: oklch(0.95 0.02 220);
+  --sidebar-foreground: oklch(0.2 0.02 30);
+  --sidebar-primary: oklch(0.65 0.22 15);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.55 0.18 140);
+  --sidebar-accent-foreground: oklch(1 0 0);
+  --sidebar-border: oklch(0.7 0.08 40);
+  --sidebar-ring: oklch(0.65 0.22 15);
+}
+
+/* Dark Mode - Underground theme */
+.dark {
+  --background: oklch(0.15 0.02 30);
+  --foreground: oklch(0.95 0.02 50);
+  
+  --card: oklch(0.2 0.02 30);
+  --card-foreground: oklch(0.95 0.02 50);
+  
+  --popover: oklch(0.18 0.02 30);
+  --popover-foreground: oklch(0.95 0.02 50);
+  
+  --primary: oklch(0.75 0.25 15);
+  --primary-foreground: oklch(0.1 0.01 30);
+  
+  --secondary: oklch(0.6 0.2 140);
+  --secondary-foreground: oklch(0.1 0.01 30);
+  
+  --muted: oklch(0.25 0.04 35);
+  --muted-foreground: oklch(0.6 0.06 40);
+  
+  --accent: oklch(0.7 0.2 25);
+  --accent-foreground: oklch(0.1 0.01 30);
+  
+  --destructive: oklch(0.6 0.22 25);
+  
+  --border: oklch(0.35 0.05 35);
+  --input: oklch(0.3 0.04 35);
+  --ring: oklch(0.75 0.25 15);
+  
+  --chart-1: oklch(0.75 0.25 15);
+  --chart-2: oklch(0.6 0.2 140);
+  --chart-3: oklch(0.9 0.15 50);
+  --chart-4: oklch(0.85 0.12 200);
+  --chart-5: oklch(0.65 0.18 200);
+  
+  --sidebar: oklch(0.12 0.02 30);
+  --sidebar-foreground: oklch(0.95 0.02 50);
+  --sidebar-primary: oklch(0.75 0.25 15);
+  --sidebar-primary-foreground: oklch(0.1 0.01 30);
+  --sidebar-accent: oklch(0.6 0.2 140);
+  --sidebar-accent-foreground: oklch(0.1 0.01 30);
+  --sidebar-border: oklch(0.35 0.05 35);
+  --sidebar-ring: oklch(0.75 0.25 15);
+}
+
+/* Mario-style animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes coinSpin {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
+@keyframes brickPattern {
+  0% { background-position: 0 0; }
+  100% { background-position: 50px 25px; }
+}
+
+@keyframes pipeGlow {
+  0%, 100% { box-shadow: 0 0 20px oklch(0.55 0.18 140 / 0.5); }
+  50% { box-shadow: 0 0 40px oklch(0.55 0.18 140 / 0.8); }
+}
+
+@keyframes questionBounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+/* Custom utilities */
+.mario-float { animation: float 3s ease-in-out infinite; }
+.mario-bounce { animation: bounce 1s ease-in-out infinite; }
+.coin-spin { animation: coinSpin 1s linear infinite; }
+.pipe-glow { animation: pipeGlow 2s ease-in-out infinite; }
+.question-bounce { animation: questionBounce 1s ease-in-out infinite; }
+
+/* Brick texture pattern */
+.brick-bg {
+  background-image: 
+    linear-gradient(335deg, oklch(0.75 0.08 45) 23px, transparent 23px),
+    linear-gradient(155deg, oklch(0.7 0.08 40) 23px, transparent 23px),
+    linear-gradient(335deg, oklch(0.75 0.08 45) 23px, transparent 23px),
+    linear-gradient(155deg, oklch(0.7 0.08 40) 23px, transparent 23px);
+  background-size: 58px 58px;
+  background-color: oklch(0.8 0.08 45);
+}
+
+/* Cloud pattern */
+.cloud-bg {
+  background: 
+    radial-gradient(ellipse at 20% 80%, oklch(1 0 0 / 0.8) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, oklch(1 0 0 / 0.6) 0%, transparent 50%),
+    linear-gradient(to bottom, var(--background), var(--background));
+}
+
+/* Pipe decoration */
+.pipe-decoration {
+  background: linear-gradient(90deg, 
+    oklch(0.3 0.08 140) 0%, 
+    oklch(0.4 0.1 140) 15%, 
+    oklch(0.55 0.18 140) 50%, 
+    oklch(0.4 0.1 140) 85%, 
+    oklch(0.3 0.08 140) 100%
+  );
+}
+
+/* Ground decoration */
+.ground-decoration {
+  background: 
+    repeating-linear-gradient(
+      90deg,
+      oklch(0.55 0.18 140) 0px,
+      oklch(0.55 0.18 140) 10px,
+      oklch(0.5 0.16 140) 10px,
+      oklch(0.5 0.16 140) 20px
+    );
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-image: 
+      radial-gradient(circle at 20% 20%, oklch(0.9 0.04 230 / 0.3) 0%, transparent 40%),
+      radial-gradient(circle at 80% 80%, oklch(0.9 0.04 210 / 0.3) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(0.85 0.04 45);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(0.65 0.22 15);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.55 0.2 10);
+}
+
+/* Focus styles for accessibility */
+.focus-mario:focus {
+  outline: 3px solid oklch(0.85 0.15 50);
+  outline-offset: 2px;
+}
+
+/* Button hover effects */
+.btn-mario {
+  @apply relative overflow-hidden transition-all duration-200;
+}
+
+.btn-mario::before {
+  content: '';
+  @apply absolute inset-0 bg-white/20 translate-y-100 transition-transform duration-200;
+}
+
+.btn-mario:hover::before {
+  @apply translate-y-0;
+}
+
+/* Card hover effects */
+.card-mario {
+  @apply transition-all duration-300;
+}
+
+.card-mario:hover {
+  @apply -translate-y-2 shadow-xl;
+  box-shadow: 0 20px 40px oklch(0.65 0.22 15 / 0.2);
+}
+
+/* Progress bar mario style */
+.progress-mario {
+  @apply relative overflow-hidden;
+}
+
+.progress-mario::after {
+  content: '';
+  @apply absolute inset-0 bg-gradient-to-r from-amber-400 to-yellow-500 animate-pulse;
+}
+
+/* Level badge */
+.level-badge {
+  @apply inline-flex items-center justify-center w-10 h-10 rounded-full font-bold text-white;
+  background: linear-gradient(135deg, oklch(0.65 0.22 15), oklch(0.75 0.25 10));
+  box-shadow: 0 4px 8px oklch(0.65 0.22 15 / 0.4);
+}
+
+/* XP display */
+.xp-display {
+  @apply inline-flex items-center gap-1 px-3 py-1.5 rounded-full font-bold;
+  background: linear-gradient(135deg, oklch(0.85 0.15 50), oklch(0.75 0.15 45));
+  color: oklch(0.25 0.05 25);
+}
+
+/* Streak flame */
+.streak-flame {
+  @apply inline-flex items-center gap-1 px-3 py-1.5 rounded-full font-bold text-white;
+  background: linear-gradient(135deg, oklch(0.9 0.2 25), oklch(0.7 0.22 20));
+  box-shadow: 0 4px 12px oklch(0.7 0.22 20 / 0.4);
+}
+
+/* Navigation link active state */
+.nav-link-active {
+  @apply bg-primary/20 text-primary border-b-2 border-primary;
+}
+
+/* Responsive typography */
+@layer utilities {
+  .text-mario-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-black tracking-tight;
+    text-shadow: 2px 2px 0 oklch(0.65 0.22 15 / 0.3);
+  }
+  
+  .text-mario-subtitle {
+    @apply text-xl md:text-2xl font-bold;
+  }
+  
+  .text-mario-body {
+    @apply text-base md:text-lg;
+  }
+  
+  /* Responsive padding */
+  .p-mario {
+    @apply p-4 md:p-6 lg:p-8;
+  }
+  
+  /* Responsive margins */
+  .m-mario {
+    @apply m-4 md:m-6 lg:m-8;
+  }
+  
+  /* Gap responsive */
+  .gap-mario {
+    @apply gap-4 md:gap-6 lg:gap-8;
+  }
+}
